@@ -1,4 +1,4 @@
-## Initial Setup
+## Initial setup
 
 1. Download libusb-win32
     * GlovePIE requires libusb-win32 in order to communicate with the PS3 controller.
@@ -33,3 +33,7 @@ Once it is set up, it's a little simpler to start it up again.  Follow these ste
 4. The LEDs on the PS3 controller should now indicate controller 1.
 5. Press the PS button on the PS3 controller.  You're now good to go.
 6. Note that if your PS3 console is plugged in, the controller will pair with it wirelessly as soon as you disconnect the USB cable and turn on the console if it is not already turned on.  It will then be impossible to use the PS3 controller with your PC until you turn off the PS3 console.
+
+## Next steps
+
+* [Configuring Descent](https://github.com/deftflux/descent-glovepie/wiki/Configuring-Descent)
