@@ -7,7 +7,7 @@ Or, if you're savvy with Git:
 2. Find the scripts under the `/dist` folder.
 3. Do a `git pull` to update to the latest version.
 
-## Next Steps
+## Next steps
 
 * [Setting up GlovePIE](https://github.com/deftflux/descent-glovepie/wiki/Setting-up-GlovePIE)
 * [Using the PS3 controller](https://github.com/deftflux/descent-glovepie/wiki/Using-the-PS3-controller)
