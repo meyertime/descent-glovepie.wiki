@@ -1,4 +1,4 @@
-The instructions here apply generally to all scripts.  The scripts themselves have comments at the top which indicate how the various controls map to the virtual joystick or keyboard.  You'll need to refer to those comments for the specific script that you're using.
+The instructions here apply generally to all scripts.  The scripts themselves have comments at the top which indicate how the various controls map to the virtual joystick or keyboard.  You'll need to refer to those comments for the specific script that you're using.  You can view these online by going [here](https://github.com/deftflux/descent-glovepie/tree/master/dist) and selecting the script.
 
 1. Go to Options -> Controls -> Customize Keyboard.
 2. Delete all keyboard assignments except for Automap (TAB).
