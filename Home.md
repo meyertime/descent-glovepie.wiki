@@ -1,5 +1,5 @@
 Here's the main documentation for using the GlovePIE scripts in this repo to play Descent.
 
-* Setting up GlovePIE
+* [Setting up GlovePIE](https://github.com/deftflux/descent-glovepie/wiki/Setting-up-GlovePIE)
 * [Downloading the scripts](https://github.com/deftflux/descent-glovepie/wiki/Downloading-the-scripts)
 * Using the PS3 controller
