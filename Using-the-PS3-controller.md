@@ -18,7 +18,7 @@
     6. Click "Install Now...".
     7. It should say "Installation successful".  Click "OK".
 7. At this point, you can run GlovePIE.  If it is already running, close it and re-open it.
-8. Open the PS3 script for GlovePIE and run it.
+8. Open the PS3 script for GlovePIE and run it.  (See [Downloading the scripts](https://github.com/deftflux/descent-glovepie/wiki/Downloading-the-scripts) if you haven't already downloaded them.)
 9. You should see the LEDs on the PS3 controller stop blinking and indicate that it is controller 1 now.
 10. Press the PS button on the PS3 controller.  This activates the controller; no other functions will work until you do.
 11. You're done!
