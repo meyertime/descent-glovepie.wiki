@@ -12,3 +12,8 @@
     * Open the .zip file and run the .exe within.
     * Windows may warn you once or twice that it can't verify the publisher.  Choose install anyway.
     * Run PPJoy.  Click the "Add" button to add a virtual joystick.  The default options are correct; click "Add".  Click "Done".
+
+## Next Steps
+
+* [Downloading the scripts](https://github.com/deftflux/descent-glovepie/wiki/Downloading-the-scripts)
+* [Using the PS3 controller](https://github.com/deftflux/descent-glovepie/wiki/Using-the-PS3-controller)
