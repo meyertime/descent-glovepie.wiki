@@ -24,7 +24,7 @@ The GlovePIE scripts found here were generated using a tool also included here. 
 
 You can run the script generator right away to regenerate the included scripts, but you probably want to make some changes first, or make a new script.
 
-1. Inside "descent-glovepie/src/maps" you'll find some .json and .txt files.  The .json files describe the mappings to use for that script, and the optional corresponding .txt file contains comments to include with the script.  Edit or create these files to your liking.
+1. Inside "descent-glovepie/src/maps" you'll find some .json and .txt files.  The .json files describe the mappings to use for that script, and the optional corresponding .txt file contains comments to include with the script.  Edit or create these files to your liking.  (See [Mapping .json definition format](https://github.com/deftflux/descent-glovepie/wiki/Mapping-.json-definition-format))
 2. Open Command Prompt.
 3. Go to the "descent-glovepie" directory.
 4. To generate all scripts, type `generate`.
