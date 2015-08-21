@@ -1,6 +1,9 @@
 1. Download and install GlovePIE
     * [GlovePIE download page](http://www.glovepie.org/lpghjkwer.php)
     * Any version should work, but I've had trouble getting 0.45 working.  Try 0.43 without Emotiv support if you have any trouble.
+    * To install GlovePIE, extract the .zip file somewhere, like maybe "C:\Games\GlovePIE".
+    * To run it, run the executable ("GlovePIE.exe" or "PIEFree.exe") in the directory you extracted it to.
+    * You can also right-click and pin it to your taskbar or start menu.
 2. Download and install PPJoy
     * PPJoy is a virtual joystick driver used by GlovePIE and the Descent scripts found here.
     * There is a problem with the PPJoy .exe file where some virus scanners think it's a virus.  This is probably due to the fact that it installs a device driver with a test-signed certificate, because normal signing costs money.  It works fine for me, but you must use at your own risk.  If you really want to play it safe, you can download and compile [the source code](http://glovepie.org/blog/2011/09/21/ppjoy-source-code/) yourself.
