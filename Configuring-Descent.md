@@ -1,17 +1,22 @@
 The instructions here apply generally to all scripts.  The scripts themselves have comments at the top which indicate how the various controls map to the virtual joystick or keyboard.  You'll need to refer to those comments for the specific script that you're using.  You can view these online by going [here](https://github.com/deftflux/descent-glovepie/tree/master/dist) and selecting the script.
 
-1. Go to Options -> Controls -> Customize Keyboard.
-2. Delete all keyboard assignments except for Automap (TAB).
-3. Use the keyboard section to assign the buttons that are mapped to keyboard keys.
-    * You'll find these listed under "Keyboard Mappings" in the script itself..
-4. Make sure Options -> Controls -> Use Joystick is checked.
-5. Go to Options -> Controls -> Customize Joystick.
-6. Delete all current joystick assigments.
-7. Assign the controls that map to joystick axes.
+1. If the gamepad you are using is already supported by Descent, such as the Xbox controller, then this may interfere with performing the control assignments in the game.  To avoid this, open the [helper.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/helper.pie) script in GlovePIE and start it at this time.
+2. Start Descent.
+3. Make sure Options -> Controls -> Use Joystick is checked.
+4. Go to Options -> Controls -> Customize Keyboard.
+5. Delete all keyboard assignments except for Automap (TAB).
+6. Use the keyboard section to assign the buttons that are mapped to keyboard keys.
+    * You'll find these listed under "Keyboard Mappings" in the script itself.
+    * If you are using helper.pie, assign them using the keyboard.
+7. Go to Options -> Controls -> Customize Joystick.
+8. Delete all current joystick assignments.
+9. Assign the controls that map to joystick axes.
     * You'll find these listed under "Joystick Axis Mappings" in the script itself.
+    * If you are using helper.pie, type Alt-1, Alt-2, etc. to assign axis 1, axis 2, etc.
     * If you use the suggested assignments, there is no need to invert any axis.  Start with none inverted; only invert if you find from playing that they need to be.
-8. Assign the controls that map to joystick buttons.
+10. Assign the controls that map to joystick buttons.
     * You'll find these listed under "Joystick Button Mappings" in the script itself.
-    * For controls that are button combos (two buttons indicated with a plus `+` sign, such as "L1+L2"), perform that combo to do the assignment.  Scripts are written in such a way that other mappings should not interfere.  Sometimes the order matters, however.  For instance, "Select+Start" may not be the same as "Start+Select".
-9. There is no need to assign anything for the "Keyboard Macros" listed in the script itself.
-10. Prepare for Descent...
+    * If you are using helper.pie, type Ctrl-1, Ctrl-2, etc. to assign button 1, button 2, etc.
+11. There is no need to assign anything for the "Keyboard Macros" listed in the script itself.
+12. If you were using helper.pie to assist with the assignments, exit Descent, stop the helper.pie script, load your controller script, start it, and restart Descent.
+13. Prepare for Descent...
