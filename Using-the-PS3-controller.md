@@ -1,3 +1,8 @@
+## Prerequisites
+
+* Install GlovePIE and PPJoy.  (See [Setting up GlovePIE](https://github.com/deftflux/descent-glovepie/wiki/Setting-up-GlovePIE))
+* Download ps3.pie.  (See [Downloading the scripts](https://github.com/deftflux/descent-glovepie/wiki/Downloading-the-scripts))
+
 ## Initial setup
 
 1. Download libusb-win32
