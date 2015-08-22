@@ -1,6 +1,6 @@
 The instructions here apply generally to all scripts.  The scripts themselves have comments at the top which indicate how the various controls map to the virtual joystick or keyboard.  You'll need to refer to those comments for the specific script that you're using.  You can view these online by going [here](https://github.com/deftflux/descent-glovepie/tree/master/dist) and selecting the script.
 
-1. If the gamepad you are using is already supported by Descent, such as the Xbox controller, then this may interfere with performing the control assignments in the game.  To avoid this, open the [helper.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/helper.pie) script in GlovePIE and start it at this time.
+1. If the gamepad you are using is already supported by Descent, such as the XBOX controller, then this may interfere with performing the control assignments in the game.  To avoid this, open the [helper.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/helper.pie) script in GlovePIE and start it at this time.
 2. Start Descent.
 3. Make sure Options -> Controls -> Use Joystick is checked.
 4. Go to Options -> Controls -> Customize Keyboard.
