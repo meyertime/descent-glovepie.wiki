@@ -20,3 +20,4 @@
 
 * [Downloading the scripts](https://github.com/deftflux/descent-glovepie/wiki/Downloading-the-scripts)
 * [Using the PS3 controller](https://github.com/deftflux/descent-glovepie/wiki/Using-the-PS3-controller)
+* [Using the XBOX controller](https://github.com/deftflux/descent-glovepie/wiki/Using-the-XBOX-controller)
