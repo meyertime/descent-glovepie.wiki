@@ -13,3 +13,4 @@ Or, if you're savvy with Git:
 
 * [Setting up GlovePIE](https://github.com/deftflux/descent-glovepie/wiki/Setting-up-GlovePIE)
 * [Using the PS3 controller](https://github.com/deftflux/descent-glovepie/wiki/Using-the-PS3-controller)
+* [Using the XBOX controller](https://github.com/deftflux/descent-glovepie/wiki/Using-the-XBOX-controller)
