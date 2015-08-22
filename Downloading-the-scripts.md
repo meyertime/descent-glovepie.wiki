@@ -1,5 +1,7 @@
 Download the most recent version by doing a right-click, "save as":
+* [helper.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/helper.pie)
 * [ps3.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/ps3.pie)
+* [xbox.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/xbox.pie)
 
 Or, if you're savvy with Git:
 
