@@ -15,6 +15,7 @@
     * Open the .zip file and run the .exe within.
     * Windows may warn you once or twice that it can't verify the publisher.  Choose install anyway.
     * Run PPJoy.  Click the "Add" button to add a virtual joystick.  The default options are correct; click "Add".  Click "Done".
+    * At this point, you may need to restart your computer.  The program doesn't say you need to, but I've found from experience that it doesn't work properly until you do.
 
 ## Next steps
 
