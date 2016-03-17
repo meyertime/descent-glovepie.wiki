@@ -1,6 +1,6 @@
 1. Download and install GlovePIE
-    * [GlovePIE download page](http://www.glovepie.org/lpghjkwer.php)
-    * Any version should work, but I've had trouble getting 0.45 working.  Try 0.43 without Emotiv support if you have any trouble.
+    * ~~[GlovePIE download page](http://www.glovepie.org/lpghjkwer.php)~~  The GlovePIE site appears to have been hacked.  Here is the file that I have:  [GlovePIE download link](http://github.com/deftflux/descent-glovepie/raw/master/tools/GlovePIEWithoutEmotiv043.zip)
+    * ~~Any version should work, but I've had trouble getting 0.45 working.  Try 0.43 without Emotiv support if you have any trouble.~~
     * To install GlovePIE, extract the .zip file somewhere, like maybe "C:\Games\GlovePIE".
     * To run it, run the executable ("GlovePIE.exe" or "PIEFree.exe") in the directory you extracted it to.
     * You can also right-click and pin it to your taskbar or start menu.
