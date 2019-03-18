@@ -1,3 +1,17 @@
+# DEPRECATED
+
+This project is deprecated for the following reasons:
+
+- GlovePIE is dead; its web site disappeared years ago now.
+- PPJoy has a long-standing issue of requiring the installation of an unsigned driver, which is a security issue in Windows.  Further, the author has abandoned the project.
+- An open-source alternative to GlovePIE called [FreePIE](http://andersmalmgren.github.io/FreePIE/) is now available, although it does not support as many controllers as GlovePIE yet.
+- An open-source alternative to PPJoy called [vJoy](https://sourceforge.net/projects/vjoystick/) is now available, and it is released with a signed driver.
+- I have developed an alternative on Windows called [JsPie](https://github.com/deftflux/JsPie) which supports the PS3 and XBOX controllers and outputs to vJoy.
+- I have also developed an alternative on Linux called [ps3pie](https://github.com/deftflux/ps3pie).
+
+
+# Configuring Descent
+
 The instructions here apply generally to all scripts.  The scripts themselves have comments at the top which indicate how the various controls map to the virtual joystick or keyboard.  You'll need to refer to those comments for the specific script that you're using.  You can view these online by going [here](https://github.com/deftflux/descent-glovepie/tree/master/dist) and selecting the script.
 
 1. If the gamepad you are using is already supported by Descent, such as the XBOX controller, then this may interfere with performing the control assignments in the game.  To avoid this, open the [helper.pie](https://github.com/deftflux/descent-glovepie/raw/master/dist/helper.pie) script in GlovePIE and start it at this time.
