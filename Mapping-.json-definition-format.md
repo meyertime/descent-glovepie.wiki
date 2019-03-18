@@ -9,6 +9,8 @@ This project is deprecated for the following reasons:
 - I have developed an alternative on Windows called [JsPie](https://github.com/deftflux/JsPie) which supports the PS3 and XBOX controllers and outputs to vJoy.
 - I have also developed an alternative on Linux called [ps3pie](https://github.com/deftflux/ps3pie).
 
+The following documentation will remain for historical purposes.
+
 
 # Mapping .json definition format
 
